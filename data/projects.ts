@@ -36,6 +36,7 @@ export const projects: Project[] = [
   {
     title: 'Catch Me If You Can',
     url: 'https://cmiyc.coreybui.com',
+    preview: '/catchmeifyoucan-preview.jpg',
     description: 'Browser-based multiplayer 3D tag game for 2 to 8 players.',
     outcome: 'Built an authoritative game server with an 8-bot load test and automatic self-hosted deploys.',
     tags: ['Three.js', 'Colyseus', 'TypeScript'],
