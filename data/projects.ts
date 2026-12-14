@@ -20,6 +20,7 @@ export const projects: Project[] = [
   {
     title: 'Decidarr',
     url: 'https://github.com/corbui317/decidarr',
+    preview: '/decidarr-preview.jpg',
     featured: true,
     description: 'Movie-roulette app that selects titles from Plex libraries.',
     outcome: 'Built a self-hosted app with Plex, Tautulli, and TMDb integrations and themed slot-machine UI.',
