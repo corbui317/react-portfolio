@@ -44,6 +44,7 @@ export const projects: Project[] = [
   {
     title: 'Git Recipes',
     url: 'https://recipes.coreybui.com',
+    preview: '/git-recipes-preview.jpg',
     description: 'Self-hosted cookbook where recipes keep git-style version history.',
     outcome: 'Built recipe forks, version compare, cook mode and shopping lists in a single Docker container.',
     tags: ['Node.js', 'SQLite', 'Docker'],
