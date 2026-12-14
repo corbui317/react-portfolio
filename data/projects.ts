@@ -19,7 +19,7 @@ export const projects: Project[] = [
   },
   {
     title: 'Decidarr',
-    url: 'https://github.com/corbui317/decidarr',
+    url: 'https://decidarr.coreybui.com',
     preview: '/decidarr-preview.jpg',
     featured: true,
     description: 'Movie-roulette app that selects titles from Plex libraries.',
