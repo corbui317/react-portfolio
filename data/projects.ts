@@ -42,7 +42,7 @@ export const projects: Project[] = [
   },
   {
     title: 'Git Recipes',
-    url: 'https://github.com/corbui317/git-recipes',
+    url: 'https://recipes.coreybui.com',
     description: 'Self-hosted cookbook where recipes keep git-style version history.',
     outcome: 'Built recipe forks, version compare, cook mode and shopping lists in a single Docker container.',
     tags: ['Node.js', 'SQLite', 'Docker'],
