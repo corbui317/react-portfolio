@@ -33,4 +33,18 @@ export const projects: Project[] = [
     outcome: 'Delivered a polished responsive site focused on booking clarity.',
     tags: ['Business Site', 'Responsive', 'Brand'],
   },
+  {
+    title: 'Catch Me If You Can',
+    url: 'https://github.com/corbui317/catchmeifyoucan',
+    description: 'Browser-based multiplayer 3D tag game for 2 to 8 players.',
+    outcome: 'Built an authoritative game server with an 8-bot load test and automatic self-hosted deploys.',
+    tags: ['Three.js', 'Colyseus', 'TypeScript'],
+  },
+  {
+    title: 'Git Recipes',
+    url: 'https://github.com/corbui317/git-recipes',
+    description: 'Self-hosted cookbook where recipes keep git-style version history.',
+    outcome: 'Built recipe forks, version compare, cook mode and shopping lists in a single Docker container.',
+    tags: ['Node.js', 'SQLite', 'Docker'],
+  },
 ];
