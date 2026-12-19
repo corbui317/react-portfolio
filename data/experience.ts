@@ -11,8 +11,8 @@ export interface Role {
 
 export const roles: Role[] = [
   {
-    company: 'Cognizant (Meta Contract)',
-    title: 'Tech Lead',
+    company: 'Meta',
+    title: 'Software Engineer',
     location: 'Austin, TX',
     start: 'Jun 2024',
     end: 'Present',
@@ -26,8 +26,8 @@ export const roles: Role[] = [
     tech: ['Java', 'Presto', 'Apache Kafka', 'Google Guice', 'Airlift'],
   },
   {
-    company: 'Cognizant (Meta Contract)',
-    title: 'Senior Systems Engineer',
+    company: 'Meta',
+    title: 'Systems Engineer',
     location: 'Austin, TX',
     start: 'Jun 2022',
     end: 'Jun 2024',
